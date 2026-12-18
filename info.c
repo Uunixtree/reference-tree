@@ -117,7 +117,7 @@ struct infofile *new_infofile(const char *path, bool checkparents, bool is_globa
 
   inf = xmalloc(sizeof(struct infofile));
   inf->comments = chead;
-  inf->path = scopy(is_global ? "" : path);
+  inf->path = scopy(is_global ? "." : path);
   inf->rel = rel;
   inf->next = NULL;
 
